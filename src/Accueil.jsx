@@ -29,6 +29,11 @@ function Accueil() {
               <h2 className="fs-4 text-muted mb-4" style={{ fontWeight: 400 }}>
                 Développeur Web Full Stack Junior - Web, mobile et Odoo
               </h2>
+              <div className="d-flex gap-2 flex-wrap mb-3">
+  <span className="badge bg-primary fs-6 px-3 py-2">🐧 Ubuntu / Linux</span>
+  <span className="badge bg-secondary fs-6 px-3 py-2">Git</span>
+           <span className="badge bg-secondary fs-6 px-3 py-2">VS Code</span>
+</div>
               <p className="lead mb-4">
 
                   Étudiant en troisième année de Licence en Informatique à l'EMIT
