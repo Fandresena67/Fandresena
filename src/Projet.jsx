@@ -66,7 +66,14 @@ function Projet() {
   ],
   lienDemo: "https://mada-stock.vercel.app/",
 },
-
+    {
+      id: 7,
+      titre: "HotelManager",
+      description: "Application desktop full Java de gestion hôtelière : authentification sécurisée (BCrypt), gestion des clients/chambres/réservations avec anti-double-réservation, check-in/check-out automatisé, suivi des paiements, facturation imprimable, rôles utilisateurs différenciés (Admin/Réceptionniste/Gestionnaire), et interface Swing avec base de données MySQL.",
+      image: "/hotelmanager-app.png",
+      tech: ["Java", "Swing", "MySQL", "JDBC", "BCrypt"],
+      lienDemo: "https://github.com/Fandresena67/HotelManager",
+    },
     {
       id: 9,
       titre: "Yummy Restaurant",
@@ -125,25 +132,26 @@ function Projet() {
       lienDemo: "https://hotel-frotend.vercel.app/",
     },
 
+
+
+    // {
+    //   id: 1,
+    //   titre: "Portfolio personnel",
+    //   description: "Portfolio moderne développé avec React, React Router et Bootstrap pour présenter mon profil, mes compétences et mes projets. Interface responsive déployée sur Vercel.",
+    //   image: "/fa.png",
+    //   tech: ["React", "React Router", "Bootstrap", "Vite", "Vercel"],
+
+    //   lienDemo: "https://fandresena-five.vercel.app",
+    // },
     {
-      id: 7,
-      titre: "HotelManager",
-      description: "Application desktop full Java de gestion hôtelière : authentification sécurisée (BCrypt), gestion des clients/chambres/réservations avec anti-double-réservation, check-in/check-out automatisé, suivi des paiements, facturation imprimable, rôles utilisateurs différenciés (Admin/Réceptionniste/Gestionnaire), et interface Swing avec base de données MySQL.",
-      image: "/hotelmanager-app.png",
-      tech: ["Java", "Swing", "MySQL", "JDBC", "BCrypt"],
-      lienDemo: "https://github.com/Fandresena67/HotelManager",
+      id: 4,
+      titre: "STOCKPRO",
+      description: "Application de gestion de stock pour boutique informatique avec suivi des mouvements, alertes de seuil critique et persistance des données via le LocalStorage.",
+      image: "/stock.png",
+      tech: ["LocalStorage", "JavaScript", "CSS3", "HTML5"],
+      lienDemo: "https://stock-app-two-beta.vercel.app/",
     },
-
-    {
-      id: 1,
-      titre: "Portfolio personnel",
-      description: "Portfolio moderne développé avec React, React Router et Bootstrap pour présenter mon profil, mes compétences et mes projets. Interface responsive déployée sur Vercel.",
-      image: "/fa.png",
-      tech: ["React", "React Router", "Bootstrap", "Vite", "Vercel"],
-
-      lienDemo: "https://fandresena-five.vercel.app",
-    },
-
+    
     {
       id: 2,
       titre: "App Météo",
@@ -162,14 +170,7 @@ function Projet() {
       lienDemo: "https://fandy7-todo-liste.vercel.app/",
     },
 
-    {
-      id: 4,
-      titre: "STOCKPRO",
-      description: "Application de gestion de stock pour boutique informatique avec suivi des mouvements, alertes de seuil critique et persistance des données via le LocalStorage.",
-      image: "/stock.png",
-      tech: ["LocalStorage", "JavaScript", "CSS3", "HTML5"],
-      lienDemo: "https://stock-app-two-beta.vercel.app/",
-    },
+    
   ]
 
   return (
